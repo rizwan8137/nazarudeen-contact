@@ -5,10 +5,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#101827">
+  <meta name="description" content="Contact Nazarudeen">
   <title>Nazarudeen | Contact</title>
 
   <style>
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
 
     body {
       margin: 0;
@@ -45,8 +48,15 @@
       font-weight: bold;
     }
 
-    h1 { margin: 0 0 8px; font-size: 29px; }
-    .subtitle { color: #a8b5c8; margin-bottom: 28px; }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 29px;
+    }
+
+    .subtitle {
+      color: #a8b5c8;
+      margin-bottom: 28px;
+    }
 
     .buttons {
       display: grid;
@@ -55,12 +65,19 @@
 
     .btn {
       display: block;
-      padding: 17px;
+      padding: 17px 12px;
       border-radius: 13px;
       text-decoration: none;
       font-weight: bold;
+      font-size: 15px;
       background: #65d6a6;
       color: #071321;
+      transition: 0.2s;
+    }
+
+    .btn:hover {
+      opacity: 0.85;
+      transform: translateY(-2px);
     }
 
     .secondary {
@@ -79,48 +96,85 @@
       line-height: 1.8;
     }
 
-    .numbers a { color: white; text-decoration: none; }
-    footer { margin-top: 24px; color: #8292a9; font-size: 11px; }
+    .numbers a {
+      color: white;
+      text-decoration: none;
+    }
+
+    footer {
+      margin-top: 24px;
+      color: #8292a9;
+      font-size: 11px;
+    }
   </style>
 </head>
 
 <body>
+
   <main class="card">
 
     <div class="avatar">N</div>
 
     <h1>Nazarudeen</h1>
-    <p class="subtitle">Save my contact or get in touch</p>
+
+    <p class="subtitle">
+      Save my contact or get in touch
+    </p>
 
     <div class="buttons">
 
+      <!-- WhatsApp -->
       <a class="btn"
          href="https://wa.me/918137893104"
-         target="_blank" rel="noopener">
+         target="_blank"
+         rel="noopener">
         WhatsApp
       </a>
 
-      <a class="btn secondary" href="tel:+966558405515">
-        Call Saudi Arabia
+      <!-- Saudi Number -->
+      <a class="btn secondary"
+         href="tel:+966558405515">
+        Call +966 55 840 5515
       </a>
 
-      <a class="btn secondary" href="tel:+918137893104">
-        Call India
+      <!-- India Number -->
+      <a class="btn secondary"
+         href="tel:+918137893104">
+        Call +91 81378 93104
       </a>
 
-      <a class="btn secondary" href="./Nazarudeen.vcf" download>
+      <!-- Save Contact -->
+      <a class="btn secondary"
+         href="./Nazarudeen.vcf"
+         download>
         Save Contact
       </a>
 
     </div>
 
     <div class="numbers">
-      <div>Saudi Arabia: <a href="tel:+966558405515">+966 55 840 5515</a></div>
-      <div>India: <a href="tel:+918137893104">+91 81378 93104</a></div>
+
+      <div>
+        Saudi Arabia:
+        <a href="tel:+966558405515">
+          +966 55 840 5515
+        </a>
+      </div>
+
+      <div>
+        India:
+        <a href="tel:+918137893104">
+          +91 81378 93104
+        </a>
+      </div>
+
     </div>
 
-    <footer>THANK YOU FOR CONNECTING</footer>
+    <footer>
+      THANK YOU FOR CONNECTING
+    </footer>
 
   </main>
+
 </body>
 </html>
